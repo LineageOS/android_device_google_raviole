@@ -471,8 +471,8 @@ lib/libmediautils_vendor.so
 lib/libmemunreachable.so
 lib/libminijail.so
 lib/libnbaio_mono.so
-lib/libprotobuf-cpp-full-6.33.5.so
-lib/libprotobuf-cpp-lite-6.33.5.so
+lib/libprotobuf-cpp-full-6.33.5-absl20260526.so
+lib/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 lib/libreference-ril.so
 lib/libril.so
 lib/librilutils.so
@@ -653,8 +653,8 @@ lib64/libonce_cell.dylib.so
 lib64/libpng.so
 lib64/libpower.so
 lib64/libprocessgroup.so
-lib64/libprotobuf-cpp-full-6.33.5.so
-lib64/libprotobuf-cpp-lite-6.33.5.so
+lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so
+lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 lib64/libreference-ril.so
 lib64/libregex.dylib.so
 lib64/libregex_syntax.dylib.so

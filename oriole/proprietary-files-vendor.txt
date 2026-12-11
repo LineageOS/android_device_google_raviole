@@ -1409,8 +1409,6 @@ vendor/lib/libmahalcontroller.so
 vendor/lib/libmetrics_logger.so
 vendor/lib/liboemservice.so
 vendor/lib/libpixelatoms_defs.so
-vendor/lib/libprotobuf-cpp-full-6.33.5-absl20260526.so
-vendor/lib/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 vendor/lib/libril_gfeature.so
 vendor/lib/libril_sitril.so
 vendor/lib/libsensorsuez.so
@@ -1564,8 +1562,6 @@ vendor/lib64/libpixelatoms_defs.so
 vendor/lib64/libpixelhealth.so
 vendor/lib64/libpixelstats.so
 vendor/lib64/libpixelstatsflags.so
-vendor/lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so
-vendor/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 vendor/lib64/libril_gfeature.so
 vendor/lib64/libril_sitril.so
 vendor/lib64/librtxproto_aidl-default.so

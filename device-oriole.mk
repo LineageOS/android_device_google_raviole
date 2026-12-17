@@ -19,6 +19,7 @@ PRODUCT_PACKAGES += \
     DeviceAsWebcamRaviole \
     FrameworkResOverlayProductRaviole \
     FrameworkResOverlayVendorRaviole \
+    GoogleConfigOverlayRaviole \
     ONSOverlayVendorRaviole \
     PixelNfcOverlayRaviole \
     SafetyRegulatoryInfoOverlayProductRaviole \

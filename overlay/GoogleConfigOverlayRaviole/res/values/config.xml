@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Package name of the system app that implements the share cast sender code -->
+    <string name="config_shareCastPackage" translatable="false">com.google.android.gms</string>
+
+    <!-- meta-data label of the route id -->
+    <string name="config_shareCastRouteId" translatable="false">Share-Cast-Route-Id</string>
+</resources>
